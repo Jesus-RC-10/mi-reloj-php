@@ -1,0 +1,14 @@
+# Docker
+*.log
+
+# Dependencias
+node_modules/
+vendor/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
